@@ -57,6 +57,8 @@ jobs:
         run: |
           npm install --no-save playwright@1.56.1
           npx playwright install --with-deps chromium
+      - name: Verify contextual map prototype interactions
+        run: node tests/browser-prototype-contextual-map.mjs
       - name: Verify admin route editing in real browser
         env:
           TEST_ADMIN_EMAIL: ci@example.invalid
